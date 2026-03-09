@@ -161,7 +161,7 @@ class SearchEngine:
             print(f"\n#{rank} [doc_id={doc_id}] score={score:.4f}")
             if meta:
                 print(f"{meta}")
-            print(f"\nID в оригинальном корпусе: {index+1}")
+            print(f"ID в оригинальном корпусе: {index+1}\n")
             print(f"{preview}")
 
 
